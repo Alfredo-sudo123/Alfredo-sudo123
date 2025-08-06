@@ -1,5 +1,6 @@
-## Hi there 👋
+# Hi, I'm Alfredo
 
+### Hello, my name is Alfredo Martinez-Melchor, and I'm currently a student at RPI (Rensselaer Polytechnic Institute) studying computer science and Computer & Systems Engineering! I'm a big fan of SWE, AI, ML, robotics, and chip design. In the future, I hope to work in one of these fields.
 <!--
 **Alfredo-sudo123/Alfredo-sudo123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
